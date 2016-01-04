@@ -1,10 +1,21 @@
 Welcome to the Reporta-apps-and-backend-db wiki!
 
-We’ve posted here the code for both the iOS app as well as the backend server. Android will be available shortly.
+We’ve posted here the code for both the iOS and Android versions of the app as well as the backend server.
 
 It’s been released under GPL 3 and users are free to review, comment and reuse the code any way they like.
 
 We’d love to hear your comments and suggestion on how to improve the code and additional features you’d like to see in it.  All we ask is that comments and contributions be reasonably respectful and made in the spirit of improving Reporta and the functions it provides users. We will absolutely take them to heart as we work on future releases.
+
+***************************************************************
+One of the things we're most interested in exploring is the best data encryption methodology for the mobile apps and their connection back to the server.  The initial release of the apps, and this public release, primary deploy iOS and Android native encryption. We've tweaked it in this public release based on feedback we got from out circle of advisers and other in the digital freedom community.  
+
+We've had numerous discussions regarding the best encryption implementations within Reporta's use case.  Reporta's use case presents two big challenges for implementing encryption.  First is the need for a remote server--the app MUST use the backend server so that alerts can be sent even if a user's phone is unavailable.  When conducting our user research we consistently heard from journalists in the field that when being harassed, their phone is almost always taken from them.  So moving the alert process off the phone to the server is critical to the app's effectiveness.
+
+The second challenge is that Reporta must be able to send alerts in clear text so recipients don't need a client to decrypt any alerts the app sends when a journalist is in danger.  So point to point encryption (which is the best solution from a pure security perspective) just isn't a workable approach.
+
+So you can see that implementing encryption on the app is not simple.  While there are lots of options, no one approach arose as the one to embrace.   We're VERY interested in seeing if others, once they've taken a look at things, have some useful suggestions
+
+*********************************************************************************
 
 What’s in the public code?
 Reporta has been updated since the initial launch to reflect all the suggestions that folks made after we launched Reporta.  In addition, we've revised Reporta's Privacy Policy and Terms of Service to reflect those changes. 
